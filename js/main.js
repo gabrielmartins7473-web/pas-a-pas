@@ -15,6 +15,7 @@ import * as progres from './screens/progres.js';
 import * as reglages from './screens/reglages.js';
 import * as sante from './screens/sante.js';
 import * as onboarding from './screens/onboarding.js';
+import * as installation from './screens/installation.js';
 
 const SCREENS = { accueil, seances, seance: seances, missions, progres, reglages, sante };
 const NAV = [
@@ -162,12 +163,12 @@ function renderNav(active) {
 let lastRouteKey = '';
 function render() {
   if (!app.state.onboarded) {
-    root.innerHTML = onboarding.render(app);
-    onboarding.mount?.(root, app);
+    const screen = installation.shouldShow(app) ? installation : onboarding;
+    root.innerHTML = screen.render(app);
     renderNav(null);
     window.scrollTo(0, 0);
     lastRouteKey = '';
-    document.title = 'Bienvenue – Pas à pas';
+    document.title = screen.title;
     return;
   }
   const { route, param } = parseHash();
@@ -187,7 +188,7 @@ function render() {
 }
 
 function currentScreen() {
-  if (!app.state.onboarded) return onboarding;
+  if (!app.state.onboarded) return installation.shouldShow(app) ? installation : onboarding;
   return SCREENS[parseHash().route];
 }
 
