@@ -1,7 +1,7 @@
 // Service worker : garde l'appli en mémoire pour qu'elle marche sans connexion.
 // Changer VERSION à chaque mise en ligne d'une nouvelle version.
 
-const VERSION = 'pas-a-pas-v1.1.0';
+const VERSION = 'pas-a-pas-v1.1.1';
 const ASSETS = [
   './',
   './index.html',
