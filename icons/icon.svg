@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7A477"/>
+      <stop offset="0.55" stop-color="#E9754F"/>
+      <stop offset="1" stop-color="#D2593A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#FFE7C4" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FFE7C4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <g id="fg" transform="translate(0 28)">
+    <!-- Marches qui montent -->
+    <path d="M120 392 V336 a12 12 0 0 1 12 -12 H196 V272 a12 12 0 0 1 12 -12 H272 V208 a12 12 0 0 1 12 -12 H380 a12 12 0 0 1 12 12 V380 a12 12 0 0 1 -12 12 Z"
+          fill="#FFFFFF" fill-opacity="0.96"/>
+    <!-- Petits pas -->
+    <circle cx="158" cy="300" r="14" fill="#FFF3D6"/>
+    <circle cx="234" cy="236" r="14" fill="#FFF3D6" fill-opacity="0.85"/>
+    <!-- Cœur au sommet -->
+    <path transform="translate(336 100) scale(4.2) translate(-12 -12)"
+          d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+          fill="#FFF3D6"/>
+  </g>
+</svg>
