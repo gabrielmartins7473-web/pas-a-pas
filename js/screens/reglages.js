@@ -6,7 +6,7 @@ import { todayKey, daysBetween, formatDayMonth } from '../dates.js';
 import { esc, fmt, ICONS, toast, sheet, isIOS, isStandalone } from '../ui.js';
 
 export const title = 'Réglages – Pas à pas';
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 
 export function render(app) {
   const s = app.state;
