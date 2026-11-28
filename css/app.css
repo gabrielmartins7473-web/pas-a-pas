@@ -674,6 +674,10 @@ body.no-scroll .toast { bottom: auto; top: calc(var(--safe-t) + 14px); }
 .ios-btn .ico { width: 24px; height: 24px; }
 .ios-dots { height: 30px; min-width: 44px; }
 .install-copy { margin-top: 10px; }
+.install-alt { display: grid; gap: 10px; background: var(--surface-2); border: 2px solid var(--line); border-radius: 20px; padding: 16px; }
+.install-alt h2 { font-size: 20px; font-weight: 850; margin-bottom: 2px; }
+.install-addr { margin: 4px 0 0; font-size: 16px; color: var(--ink-2); text-align: center; }
+.install-addr b { display: inline-block; margin-top: 4px; font-size: 17px; color: var(--ink); word-break: break-all; user-select: all; -webkit-user-select: all; }
 .install-url { width: 100%; margin-top: 8px; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); background: var(--surface-2); color: var(--ink-2); font-size: 15px; }
 .install-arrow {
   position: fixed; left: 50%; bottom: calc(var(--safe-b) + 10px); transform: translateX(-50%);
