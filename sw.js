@@ -1,7 +1,7 @@
 // Service worker : garde l'appli en mémoire pour qu'elle marche sans connexion.
 // Changer VERSION à chaque mise en ligne d'une nouvelle version.
 
-const VERSION = 'pas-a-pas-v1.0.0';
+const VERSION = 'pas-a-pas-v1.0.1';
 const ASSETS = [
   './',
   './index.html',
@@ -60,9 +60,12 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (req.mode === 'navigate') {
-    event.respondWith(
-      caches.match('./index.html').then((cached) => cached || fetch(req)),
-    );
+    // Seule la page de l'appli sort du cache ; les autres pages (ex. tests) passent par le réseau.
+    const scopePath = new URL(self.registration.scope).pathname;
+    const isApp = url.pathname === scopePath || url.pathname === `${scopePath}index.html`;
+    event.respondWith(isApp
+      ? caches.match('./index.html').then((cached) => cached || fetch(req))
+      : fetch(req).catch(() => caches.match(req, { ignoreSearch: true })));
     return;
   }
 
