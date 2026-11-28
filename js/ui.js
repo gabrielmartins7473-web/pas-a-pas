@@ -164,6 +164,8 @@ export const ICONS = {
   cadenas: svg('<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>'),
   partager: svg('<path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><rect x="4" y="11" width="16" height="10" rx="2" stroke-dasharray="0"/>'),
   fermer: svg('<path d="M18 6 6 18M6 6l12 12"/>', 'stroke-width="2.6"'),
+  ajouter: svg('<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/>'),
+  flecheBas: svg('<path d="M12 4v15"/><path d="m5 13 7 7 7-7"/>', 'stroke-width="3"'),
 };
 
 /* ---------- Phrases douces ---------- */
