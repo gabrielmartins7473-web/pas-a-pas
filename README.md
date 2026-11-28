@@ -44,6 +44,17 @@ Sans rien installer sur l'ordinateur, tout se fait depuis le site github.com :
 > Le fichier `.nojekyll` commence par un point : le Finder le cache. Ce n'est pas grave s'il n'est
 > pas envoyé, l'appli marche sans.
 
+## Envoyer l'appli à maman
+
+- **Le plus simple** : ouvre la fiche [installer.html](https://gabrielmartins7473-web.github.io/pas-a-pas/installer.html)
+  sur ton ordinateur (ou imprime-la) et fais scanner le QR code avec l'appareil photo de son iPhone :
+  le lien s'ouvre directement dans Safari. Le QR code seul est dans `partage/qr-pas-a-pas.png`.
+- **Par SMS ou iMessage** : envoie-lui l'adresse. Évite WhatsApp, qui ouvre les liens dans son propre
+  navigateur (il faut alors toucher « Ouvrir dans Safari »).
+- Quand elle ouvre le lien dans Safari, l'appli lui montre d'abord un écran « Installe d'abord l'appli »
+  avec les 3 gestes à faire, pour qu'elle commence directement dans l'appli installée (sur iPhone, l'appli
+  installée garde ses données à part de Safari).
+
 ## Installer l'appli sur l'iPhone de maman
 
 1. Sur son iPhone, ouvre l'adresse dans **Safari** (pas Chrome).
